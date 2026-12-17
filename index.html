@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>If Else Statements Practice</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+<h1>If / Else Decisions</h1>
+<p>Everyday decisions written with if, else if, and else. Try each card and watch the result change.</p>
+</header>
+<main>
+
+<section class="card"><h2>Positive, Negative, or Zero</h2>
+<label for="sign-num">Enter a number</label><input id="sign-num" type="number" value="-7">
+<button id="sign-btn" type="button">Check</button>
+<div class="output" id="sign-output" aria-live="polite">Result will appear here.</div></section>
+
+<section class="card"><h2>Even or Odd</h2>
+<label for="even-num">Enter a whole number</label><input id="even-num" type="number" value="14">
+<button id="even-btn" type="button">Check</button>
+<div class="output" id="even-output" aria-live="polite">Result will appear here.</div></section>
+
+<section class="card"><h2>Grade from Marks</h2>
+<p>90+ = A, 80+ = B, 70+ = C, 60+ = D, below 60 = F.</p>
+<label for="grade-marks">Marks (0-100)</label><input id="grade-marks" type="number" min="0" max="100" value="85">
+<button id="grade-btn" type="button">Get grade</button>
+<div class="output" id="grade-output" aria-live="polite">Your grade will appear here.</div></section>
+
+<section class="card"><h2>Voting Eligibility</h2>
+<label for="vote-age">Your age</label><input id="vote-age" type="number" min="0" value="19">
+<button id="vote-btn" type="button">Check eligibility</button>
+<div class="output" id="vote-output" aria-live="polite">Result will appear here.</div></section>
+
+<section class="card"><h2>Largest of Three Numbers</h2>
+<div class="row">
+<div><label for="big1">First</label><input id="big1" type="number" value="12"></div>
+<div><label for="big2">Second</label><input id="big2" type="number" value="45"></div>
+<div><label for="big3">Third</label><input id="big3" type="number" value="30"></div>
+</div>
+<button id="big-btn" type="button">Find largest</button>
+<div class="output" id="big-output" aria-live="polite">Result will appear here.</div></section>
+
+<section class="card"><h2>Leap Year Check</h2>
+<label for="leap-year">Enter a year</label><input id="leap-year" type="number" value="2024">
+<button id="leap-btn" type="button">Check year</button>
+<div class="output" id="leap-output" aria-live="polite">Result will appear here.</div></section>
+
+<section class="card wide"><h2>Simple Login Check</h2>
+<p>Demo hint: username <strong>hassaan</strong>, password <strong>12345</strong>.</p>
+<div class="row">
+<div><label for="login-user">Username</label><input id="login-user" type="text" autocomplete="username" placeholder="Enter username"></div>
+<div><label for="login-pass">Password</label><input id="login-pass" type="password" autocomplete="current-password" placeholder="Enter password"></div>
+</div>
+<button id="login-btn" type="button">Log in</button>
+<div class="output" id="login-output" aria-live="polite">Login result will appear here.</div></section>
+
+</main>
+<footer><p>Built with HTML, CSS, and JavaScript.</p></footer>
+</body>
+</html>
